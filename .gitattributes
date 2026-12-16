@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Preserve frozen assets across Windows and other checkouts.
+source/TraceOne-Web-Tester/** -text

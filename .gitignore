@@ -1,0 +1,17 @@
+# User exports and local configuration
+TraceOne-*.json
+TraceOne-*.csv
+.env
+.env.*
+*.log
+*.zip
+*.user.js
+!source/TraceOne-Work-Tester-v1.4.8.user.js
+outputs/
+node_modules/
+__pycache__/
+*.pyc
+playwright-report/
+test-results/
+.DS_Store
+Thumbs.db
